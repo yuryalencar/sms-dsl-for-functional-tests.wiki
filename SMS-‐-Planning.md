@@ -67,10 +67,13 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 > In designing the search string, only the Intervention (functional testing) and Outcome (DSLs) elements of PICOC were operationalized into keywords. The Population (all studies), Comparison (not applicable), and Context (academic and industrial) were considered too general or irrelevant for effective keyword construction and were instead addressed during the study selection phase.
 
 #### Keywords and Synonyms
+
 | Keyword | Synonyms | Related to |
 | ------------- | ------------- | ------------- |
-| Domain-Specific Language | domain specific language, domain-specific-language, domain-specific modeling language, domain-specific modeling language, domain-specific-modeling language, domain-specific-modeling-language, DSL, DSML | Outcome|
-| Functional testing | black box test, black-box test, black box testing, black-box testing, functional test, regression test, regression testing, acceptance test, acceptance testing | Intervention |
+| Domain-Specific Language | DSL, DSML, domain specific language, domain-specific language, domain specific modeling language, domain-specific modeling language, domain specific programming language, domain-specific programming language | Outcome|
+| Functional testing | functional test, functional testing, black box test, black-box test, black box testing, black-box testing, regression test, regression testing, acceptance test, acceptance testing, specification-based test, specification-based testing, requirements-based test, requirements-based testing, behavioral test, behavioral testing | Intervention |
+
+> Following reviewer recommendations, additional synonyms such as “specification-based testing,” “requirements-based testing,” and “behavioral testing” were included to improve coverage and reduce the risk of missing relevant studies.
 
 #### Search String
 
