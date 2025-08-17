@@ -25,3 +25,17 @@ _Ps.: For more articles details view in SMS branch._
 | Scopus | 46 |
 | Springer Link | 638 |
 | EI Compendex | 31 |
+
+-------------------------------------
+
+### In this table, the number of imported studies is presented on 2025 version
+-------------------------------------
+
+| Source | Imported Studies |
+| ------ | ---------------- |
+| ACM Digital Library | 228 |
+| IEEE Digital Library | 897 |
+| Science Direct | 000 |
+| Scopus | 00 |
+| Springer Link | 000 |
+| EI Compendex | 00 |
