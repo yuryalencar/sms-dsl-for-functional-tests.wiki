@@ -14,7 +14,7 @@ Question | DSLs for Functional Tests | Notes to reviewer
 RQ01 | Application domains of the DSL | String field
 RQ02 | DSL features | String field
 RQ03 | Technologies and notations used in DSL development | String field
-RQ03 | DSL type (internal/external, textual/graphical, etc.) | String field
+RQ03 | DSL type (textual/graphical, etc.) | String field
 RQ04 | Techniques/approaches/methods used to ensure coverage in functional testing | String field
 RQ05 | How System Under Test (SUT) input data are specified, represented, or managed | String field
 RQ06 | Reported benefits of using DSLs | String field
