@@ -34,7 +34,20 @@ After retrieving the initial set of studies from the digital libraries and snowb
 4. Exclusion during Full Reading
 * Studies could still be excluded during the full-text reading phase if any exclusion criteria became evident.
 
-#### PICOC
+
+#### Selection Criteria
+| ID | Inclusion Criteria |
+| ------------- | ------------- |
+| IC01 | The primary study must explicitly propose or present a DSL for software functional testing. |
+
+| ID | Exclusion Criteria |
+| ------------- | ------------- |
+| EC01 | Articles written in languages ​other than English. |
+| EC02 | The study does not present a DSL for software functional tests or the use of one. |
+
+> In the 2023 and 2025 execution, we insert a new exclusion criteria EC03: Previously reviewed article, for not reviewing the same article verified in 2018 version
+
+### PICOC
 To guide the planning of this Systematic Mapping Study (SMS), we adopted the PICOC framework (Population, Intervention, Comparison, Outcome, Context). The elements are defined as follows:
 * **Population:** Studies that propose or apply a Domain-Specific Language (DSL) in the context of functional software testing, retrieved from digital libraries and complemented by backward and forward snowballing.
 * **Intervention:** DSLs specifically designed or applied to support functional testing tasks, including their reported features, benefits, and limitations.
@@ -66,15 +79,3 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 | Scopus | http://www.scopus.com |
 | Springer Link | http://link.springer.com |
 | EI Compendex | http://www.engineeringvillage.com |
-
-#### Selection Criteria
-| ID | Inclusion Criteria |
-| ------------- | ------------- |
-| IC01 | The primary study must explicitly propose or present a DSL for software functional testing. |
-
-| ID | Exclusion Criteria |
-| ------------- | ------------- |
-| EC01 | Articles written in languages ​other than English. |
-| EC02 | The study does not present a DSL for software functional tests or the use of one. |
-
-ps.: In the 2023 version, we insert a new exclusion criteria EC03: Previously reviewed article, for not reviewing the same article verified in 2018 version
