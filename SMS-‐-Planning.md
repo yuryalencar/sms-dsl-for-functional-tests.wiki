@@ -38,15 +38,13 @@ After retrieving the initial set of studies from the digital libraries and snowb
 #### Selection Criteria
 | ID | Inclusion Criteria | Applied execution
 | ------------- | ------------- | ------------- |
-| IC01 | The primary study must explicitly propose or present a DSL for software functional testing. | 2018, 2023, 2025 |
+| IC01 | The study must explicitly propose, describe, or apply a Domain-Specific Language (DSL) to support functional software testing. | 2018, 2023, 2025 |
 
 | ID | Exclusion Criteria | Applied execution |
 | ------------- | ------------- | ------------- |
-| EC01 | Articles written in languages ​other than English. | 2018, 2023 and 2025 |
-| EC02 | The study does not present a DSL for software functional tests or the use of one. | 2018, 2023, 2025 |
-| EC03 | Previously reviewed article. | 2023, 2025 |
-
-> In the 2023 and 2025 execution, we insert a new exclusion criteria EC03: Previously reviewed article, for not reviewing the same article verified in 2018 version
+| EC01 | Studies not written in English. | 2018, 2023 and 2025 |
+| EC02 | Studies that only mention DSLs superficially without proposing, applying, or evaluating one for functional testing. | 2018, 2023, 2025 |
+| EC03 | Duplicated publications (e.g., technical reports and later journal extensions — the most complete version was retained). | 2023, 2025 |
 
 ### PICOC
 To guide the planning of this Systematic Mapping Study (SMS), we adopted the PICOC framework (Population, Intervention, Comparison, Outcome, Context). The elements are defined as follows:
