@@ -79,7 +79,7 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 
 | Base Search String |
 | ------------- |
-| ("domain-specific language" OR "domain specific language" OR "domain-specific-language" OR "domain specific modeling language" OR "domain-specific modeling language" OR "domain-specific-modeling language" OR "domain-specific-modeling-language" OR "DSL " OR "DSML") AND ("functional testing" OR "black box test" OR "black-box test" OR "black box testing" OR "black-box testing" OR "functional test" OR "regression test" OR "regression testing" OR "acceptance test" OR "acceptance testing") |
+| (("DSL" OR "DSML" OR "domain specific language" OR "domain-specific language" OR "domain specific modeling language" OR "domain-specific modeling language" OR "domain specific programming language" OR "domain-specific programming language") AND ("functional test" OR "functional testing" OR "black box test" OR "black-box test" OR "black box testing" OR "black-box testing" OR "regression test" OR "regression testing" OR "acceptance test" OR "acceptance testing" OR "specification-based test" OR "specification-based testing" OR "requirements-based test" OR "requirements-based testing" OR "behavioral test" OR "behavioral testing")) |
 
 #### Sources
 
