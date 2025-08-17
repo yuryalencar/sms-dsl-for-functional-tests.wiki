@@ -3,7 +3,7 @@
 ### Description:
 
 The goal of this Systematic Mapping Study (SMS) is to provide a comprehensive overview of the current state of research on Domain-Specific Languages (DSLs) for functional software testing. Specifically, the study aims to:
-* Identify the application domains where DSLs are employed and describe their key characteristics.
+* Identify the application domains where DSLs are employed and describe their key features.
 * Examine the technologies reported in the literature for building DSLs.
 * Assess the extent to which DSLs provide support for test coverage and automation.
 * Examine how DSLs support the representation, generation, and management of test data.
