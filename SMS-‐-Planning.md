@@ -9,9 +9,9 @@
 | ID | Research Question |
 | ------------- | ------------- |
 | RQ01 | In which application domains are DSLs applied to support functional software testing? |
-| RQ02 | What functional features do DSLs provide to support software testing? |
+| RQ02 | What features do DSLs provide to support functional software testing? |
 | RQ03 | What technologies, frameworks, and notations are used to develop DSLs that support software testing? |
-| RQ04 | What techniques or approaches do DSLs apply to support test coverage in functional software testing? |
+| RQ04 | What techniques or approaches do DSLs use to support test coverage in functional software testing? |
 | RQ05 | How do DSLs support the specification or management of test input data in functional software testing? |
 | RQ06 | What benefits, drawbacks, and research trends are reported regarding the use of DSLs to support functional software testing? |
 
