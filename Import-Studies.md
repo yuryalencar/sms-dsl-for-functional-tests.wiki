@@ -35,7 +35,7 @@ _Ps.: For more articles details view in SMS branch._
 | ------ | ---------------- |
 | ACM Digital Library | 228 |
 | IEEE Digital Library | 897 |
-| Science Direct | 000 |
+| Science Direct | 532 (Using 2 search strings) |
 | Scopus | 76 |
 | Springer Link | 278 |
 | EI Compendex | 51 |
