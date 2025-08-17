@@ -8,15 +8,14 @@ Are there enough data to assess the validity of the findings? If not, what is mi
 DSL name | String field
 Does the study propose or use a DSL? | Categorical (Propose / Use / Both)
 
-
 Question | DSLs for Functional Tests | Notes to reviewer
 -- | -- | --
 RQ01 | Application domains of the DSL | String field
 RQ02 | DSL features | String field
 RQ03 | Technologies and notations used in DSL development | String field
-RQ03 | DSL type (textual/graphical, etc.) | String field
-RQ04 | Techniques/approaches/methods used to ensure coverage in functional testing | String field
-RQ05 | How System Under Test (SUT) input data are specified, represented, or managed | String field
+RQ03 | DSL type (e.g., textual/graphical) | String field
+RQ04 | Techniques/approaches/methods used to support test coverage | String field
+RQ05 | How SUT input data are specified, represented, or managed | String field
 RQ06 | Reported benefits of using DSLs | String field
 RQ06 | Reported drawbacks of using DSLs | String field
 RQ06 | Reported research trends in DSL use | String field
