@@ -85,9 +85,9 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 
 |Source Name | URL 
 | ---------- | -- | 
-| ACM Digital Library | http://portal.acm.org |
-| IEEE Digital Library | http://ieeexplore.ieee.org |
-| Science Direct | http://www.sciencedirect.com |
-| Scopus | http://www.scopus.com |
-| Springer Link | http://link.springer.com |
-| EI Compendex | http://www.engineeringvillage.com |
+| ACM Digital Library | https://dl.acm.org |
+| IEEE Digital Library | https://ieeexplore.ieee.org |
+| Science Direct | https://www.sciencedirect.com |
+| Scopus | https://www.scopus.com |
+| Springer Link | https://link.springer.com |
+| EI Compendex | https://www.engineeringvillage.com |
