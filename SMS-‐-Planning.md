@@ -1,11 +1,11 @@
-#### Scope and Objectives
+### Scope and Objectives
 * Identify the application domains where DSLs are employed and describe their key features.
 * Examine the technologies reported in the literature for building DSLs.
 * Assess the extent to which DSLs provide support for test coverage and automation.
 * Examine how DSLs support the representation, generation, and management of test data.
 * Synthesize the reported benefits, limitations, and open challenges in the field.
 
-#### Research Questions
+### Research Questions
 | ID | Research Question |
 | ------------- | ------------- |
 | RQ01 | In which application domains are DSLs applied to support functional software testing? |
