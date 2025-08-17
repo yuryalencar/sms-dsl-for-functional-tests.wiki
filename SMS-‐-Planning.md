@@ -59,10 +59,10 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 | PICOC Element | How we treated it in our SMS | Our justification |
 | -- | -- | -- |
 | Population | Not included in the string | Population = "all studies proposing/using DSLs for functional testing". This is too broad/general to encode as keywords. Including terms like “study”, “experiment”, “case study” would over-restrict results and risk missing relevant papers. |
-| Intervention | Included | You added Functional Testing and its synonyms → good, this captures the actual testing perspective. |
-| Comparison | Not included | You are not comparing approaches/tools; SMS does not require direct comparisons. Excluding it is fully justified. |
-| Outcome | Included | You added DSL/DSML synonyms → good, ensures focus on Domain-Specific Languages. |
-| Context | Not included | Since both academic and industrial studies are in scope, any “context filter” (like case study, industry, academia) would be too restrictive. Better to capture them in inclusion/exclusion screening, not in the string. |
+| Intervention | Included | We added Functional Testing and its synonyms → good, this captures the actual testing perspective. |
+| Comparison | Not included | We are not comparing approaches/tools; SMS does not require direct comparisons. Excluding it is justified. |
+| Outcome | Included | We added DSL/DSML synonyms → good, ensures focus on Domain-Specific Languages. |
+| Context | Not included | Since both academic and industrial studies are in scope, any “context filter” (like case study, industry, academic) would be too restrictive. Better to capture them in inclusion/exclusion screening, not in the string. |
 
 > In designing the search string, only the Intervention (functional testing) and Outcome (DSLs) elements of PICOC were operationalized into keywords. The Population (all studies), Comparison (not applicable), and Context (academic and industrial) were considered too general or irrelevant for effective keyword construction and were instead addressed during the study selection phase.
 
