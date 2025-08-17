@@ -26,10 +26,23 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 > The adoption of the PICOC framework ensures that the planning of this SMS is systematic, transparent, and reproducible. Clearly defining the Population, Intervention, Outcome, and Context helps delimit the scope of the study and align it with established guidelines for secondary studies (e.g., Kitchenham et al., 2007; Petersen et al., 2015). The explicit decision not to include a Comparison dimension reflects the mapping nature of this work, which aims to provide an overview of the state of the art rather than evaluate or benchmark competing solutions. This structured approach strengthens the validity of the search strategy and facilitates the traceability of methodological decisions.
 
 #### Search Strategy
-* For the inclusion or exclusion of articles, the titles, abstracts, and conclusion are read in order to verify and perform a pre-selection of studies that present a DSL for software functional tests.
-* For an article to be accepted, it must have at least one of the inclusion criteria. However, if the study meets an exclusion criterion, it will be removed from the selection.
-* Thereafter, a full reading of the selected studies will be conducted in order to respond to the specified research questions. For this purpose, the data extraction form described in this plan will be used. Quality questions will also be used to evaluate articles according to their contribution to the study.
-* Studies can also be excluded during full reading if they exhibit any of the exclusion criteria.
+After retrieving the initial set of studies from the digital libraries and snowballing process, a multi-stage selection procedure was applied to ensure that only relevant and high-quality studies were included in the final corpus:
+
+1. Pre-selection (Title, Abstract, and Conclusion Screening)
+* Titles, abstracts, and conclusions were read to filter out studies that clearly did not propose or apply a DSL for functional software testing.
+* At this stage, a study was retained if it satisfied at least one inclusion criterion. However, if it matched any exclusion criterion, it was discarded immediately.
+
+2. Full-text Screening
+* All studies passing the pre-selection phase underwent a complete reading.
+* The objective of this stage was to verify relevance and to extract sufficient information to answer the Research Questions (RQs).
+* The data extraction form defined in this protocol was used to guide the process.
+
+3. Quality Assessment
+* Studies were also evaluated against a set of quality assessment questions designed to assess methodological rigor, contribution clarity, and relevance.
+* Quality scores were not used to exclude studies outright but to weigh their contribution to the synthesis.
+
+4. Exclusion during Full Reading
+* Studies could still be excluded during the full-text reading phase if any exclusion criteria became evident.
 
 #### Keywords and Synonyms
 | Keyword | Synonyms | Related to |
