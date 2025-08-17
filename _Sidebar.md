@@ -1,5 +1,5 @@
 SUMMARY
-1. [Theoretical Reference](https://github.com/yuryalencar/Teasy/wiki/Theoretical-Reference)
+1. [Systematic Mapping Study 2018/2023/2025](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Home)
    - [Systematic Mapping Study 2018/2023](https://github.com/yuryalencar/Teasy/wiki/Systematic-Mapping-Study)
      - Planning
         - [Protocol](https://github.com/yuryalencar/Teasy/wiki/Protocol)
