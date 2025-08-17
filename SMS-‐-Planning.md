@@ -25,7 +25,7 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 
 > The adoption of the PICOC framework ensures that the planning of this SMS is systematic, transparent, and reproducible. Clearly defining the Population, Intervention, Outcome, and Context helps delimit the scope of the study and align it with established guidelines for secondary studies (e.g., Kitchenham et al., 2007; Petersen et al., 2015). The explicit decision not to include a Comparison dimension reflects the mapping nature of this work, which aims to provide an overview of the state of the art rather than evaluate or benchmark competing solutions. This structured approach strengthens the validity of the search strategy and facilitates the traceability of methodological decisions.
 
-#### Search Strategy
+#### Study Selection Strategy
 After retrieving the initial set of studies from the digital libraries and snowballing process, a multi-stage selection procedure was applied to ensure that only relevant and high-quality studies were included in the final corpus:
 
 1. Pre-selection (Title, Abstract, and Conclusion Screening)
