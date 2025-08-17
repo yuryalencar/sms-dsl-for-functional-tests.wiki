@@ -13,7 +13,7 @@ SUMMARY
        - [Quality Assessment Checklist](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Quality-Assessment-Checklist)
            - [Questions](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Quality-Assessment-Checklist#questions)
            - [Answers](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Quality-Assessment-Checklist#answers)
-       - [Data Extraction Form](https://github.com/yuryalencar/Teasy/wiki/Data-Extraction-Form)
+       - [Data Extraction Form](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Data-Extraction-Form)
      - Conduction
         - [Search Strings](https://github.com/yuryalencar/Teasy/wiki/Search-Strings)
         - [Import Studies](https://github.com/yuryalencar/Teasy/wiki/Import-Studies)
