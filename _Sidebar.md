@@ -10,9 +10,9 @@ SUMMARY
            - [Keywords and Synonyms](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/SMS-%E2%80%90-Planning#keywords-and-synonyms)
            - [Search string](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/SMS-%E2%80%90-Planning#search-string)
            - [Sources](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/SMS-%E2%80%90-Planning#sources)
-       - [Quality Assessment Checklist](https://github.com/yuryalencar/Teasy/wiki/Quality-Assessment-Checklist)
-           - [Questions](https://github.com/yuryalencar/Teasy/wiki/Quality-Assessment-Checklist#questions)
-           - [Answers](https://github.com/yuryalencar/Teasy/wiki/Quality-Assessment-Checklist#answers)
+       - [Quality Assessment Checklist](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Quality-Assessment-Checklist)
+           - [Questions](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Quality-Assessment-Checklist#questions)
+           - [Answers](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Quality-Assessment-Checklist#answers)
        - [Data Extraction Form](https://github.com/yuryalencar/Teasy/wiki/Data-Extraction-Form)
      - Conduction
         - [Search Strings](https://github.com/yuryalencar/Teasy/wiki/Search-Strings)
