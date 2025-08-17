@@ -16,7 +16,7 @@ SUMMARY
        - [Data Extraction Form](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Data-Extraction-Form)
      - Conduction
         - [Search Strings](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Search-Strings)
-        - [Import Studies](https://github.com/yuryalencar/Teasy/wiki/Import-Studies)
+        - [Import Studies](https://github.com/yuryalencar/sms-dsl-for-functional-tests/wiki/Import-Studies)
         - [Study Selection](https://github.com/yuryalencar/Teasy/wiki/Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Quality-Assessment)
         - [Data Extraction](https://github.com/yuryalencar/Teasy/wiki/Data-Extraction)
