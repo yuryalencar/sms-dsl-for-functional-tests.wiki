@@ -8,12 +8,12 @@
 ### Research Questions
 | ID | Research Question |
 | ------------- | ------------- |
-| RQ01 | In which application domains are DSLs applied to support functional software testing? |
-| RQ02 | What functional features do DSLs provide to support functional software testing? |
-| RQ03 | What technologies, frameworks, and notations are used to develop DSLs that support software testing? |
-| RQ04 | What techniques or approaches do DSLs employ to support test coverage in functional software testing? |
-| RQ05 | How do DSLs support the specification or management of test input data in functional software testing? |
-| RQ06 | What benefits, drawbacks, and research trends are reported regarding the use of DSLs to support functional software testing? |
+| RQ01 | In which application domains are DSLs used to support functional software testing? |
+| RQ02 | Which functional features are provided by DSLs to support functional software testing? |
+| RQ03 | Which technologies, frameworks, and notations are employed in the development of DSLs for functional software testing? |
+| RQ04 | Which techniques or approaches are employed by DSLs to support test coverage in functional software testing? |
+| RQ05 | Which mechanisms do DSLs provide to specify or manage test input data in functional software testing? |
+| RQ06 | Which benefits, drawbacks, and research trends are reported on the use of DSLs for functional software testing? |
 
 ### Study Selection Strategy
 After retrieving the initial set of studies from the digital libraries and snowballing process, a multi-stage selection procedure was applied to ensure that only relevant and high-quality studies were included in the final corpus:
