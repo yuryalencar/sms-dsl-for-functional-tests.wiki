@@ -48,7 +48,7 @@ After retrieving the initial set of studies from the digital libraries and snowb
 
 ### PICOC
 To guide the planning of this Systematic Mapping Study (SMS), we adopted the PICOC framework (Population, Intervention, Comparison, Outcome, Context). The elements are defined as follows:
-* **Population:** Studies that propose or apply a Domain-Specific Language (DSL) in the context of functional software testing, retrieved from digital libraries and complemented by backward and forward snowballing.
+* **Population:** Studies that propose or apply a Domain-Specific Language (DSL) in the context of functional software testing, identified in digital libraries and complemented by backward and forward snowballing.
 * **Intervention:** DSLs specifically designed or applied to support functional testing tasks, including their reported features, benefits, and limitations.
 * **Comparison:** Not applicable in this SMS, as the objective is to consolidate knowledge rather than directly compare approaches.
 * **Outcome:** A systematically identified set of DSLs for functional testing, synthesized according to their main features, benefits, drawbacks, and emerging trends, to address the defined RQs.
