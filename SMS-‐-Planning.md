@@ -51,7 +51,7 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 * **Population:** Studies that propose or apply a Domain-Specific Language (DSL) in the context of functional software testing, retrieved from digital libraries and complemented by backward and forward snowballing.
 * **Intervention:** DSLs specifically designed or applied to support functional testing tasks, including their reported features, benefits, and limitations.
 * **Comparison:** Not applicable in this SMS, as the objective is to consolidate knowledge rather than directly compare approaches.
-* **Outcome:** A systematically identified set of DSLs for functional testing, together with a synthesis of their main features, benefits, drawbacks, and emerging trends.
+* **Outcome:** A systematically identified set of DSLs for functional testing, synthesized according to their main features, benefits, drawbacks, and emerging trends, to address the defined RQs.
 * **Context:** Studies conducted in both academic and industrial settings, when documented in the analyzed publications.
 
 > The adoption of the PICOC framework ensures that the planning of this SMS is systematic, transparent, and reproducible. Clearly defining the Population, Intervention, Outcome, and Context helps delimit the scope of the study and align it with established guidelines for secondary studies (e.g., Kitchenham et al., 2007; Petersen et al., 2015). The explicit decision not to include a Comparison dimension reflects the mapping nature of this work, which aims to provide an overview of the state of the art rather than evaluate or benchmark competing solutions. This structured approach strengthens the validity of the search strategy and facilitates the traceability of methodological decisions.
