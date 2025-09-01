@@ -70,8 +70,8 @@ To guide the planning of this Systematic Mapping Study (SMS), we adopted the PIC
 
 | Keyword | Synonyms | Related to |
 | ------------- | ------------- | ------------- |
-| Domain-Specific Language | DSL, DSML, domain specific language, domain-specific language, domain specific modeling language, domain-specific modeling language, domain specific programming language, domain-specific programming language | Outcome|
-| Functional testing | functional test, functional testing, black box test, black-box test, black box testing, black-box testing, regression test, regression testing, acceptance test, acceptance testing, specification-based test, specification-based testing, requirements-based test, requirements-based testing, behavioral test, behavioral testing | Intervention |
+| Domain-Specific Language | DSL, DSML, domain specific language, domain-specific language, domain specific modeling language, domain-specific modeling language, domain specific programming language, domain-specific programming language |Intervention|
+| Functional testing | functional test, functional testing, black box test, black-box test, black box testing, black-box testing, regression test, regression testing, acceptance test, acceptance testing, specification-based test, specification-based testing, requirements-based test, requirements-based testing, behavioral test, behavioral testing | Outcome |
 
 > Following reviewer recommendations, additional synonyms such as “specification-based testing,” “requirements-based testing,” and “behavioral testing” were included to improve coverage and reduce the risk of missing relevant studies.
 
